@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0092·9F47BDFE · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # 963 Hz Frequency-Enforced Staking Engine
+
+> **House Tracker Mark — HT·CODE·0092·9F47BDFE**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 
 This repository implements a comprehensive staking solution for the $HEAL token, featuring smart contracts and a React-based civic governance dashboard. The system is built on the Ontological Correctness principles of the 963 Hz Resonance Depth (ζ) Model, providing a foundation for the ScrollVerse Geospatial Sovereignty Protocol.
 
